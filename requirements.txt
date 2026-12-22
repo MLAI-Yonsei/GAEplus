@@ -1,0 +1,8 @@
+numpy==1.26.4
+torch==2.8.0
+safetensors==0.6.2
+transformer-lens==2.16.1
+transformers==4.55.2
+datasets==3.6.0
+pyarrow==19.0.1
+pandas==2.2.3

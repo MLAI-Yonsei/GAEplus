@@ -1,0 +1,22 @@
+{
+  "gpt2_sae": {
+    "layer": 8,
+    "name": "gpt2",
+    "kind": "sae"
+  },
+  "gpt2_tc": {
+    "layer": 8,
+    "name": "gpt2",
+    "kind": "transcoder"
+  },
+  "pythia_sae": {
+    "layer": 15,
+    "name": "pythia-1.4b",
+    "kind": "sae"
+  },
+  "pythia_tc": {
+    "layer": 15,
+    "name": "pythia-1.4b",
+    "kind": "transcoder"
+  }
+}

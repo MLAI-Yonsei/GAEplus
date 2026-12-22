@@ -1,0 +1,1 @@
+"""Geometry-adaptive dictionary explainers."""
